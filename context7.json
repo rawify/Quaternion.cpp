@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Quaternion.cpp",
+  "description": "C++ quaternion arithmetic and three-dimensional rotation utilities for Arduino and native projects.",
+  "excludeFolders": ["build", "dist", "coverage", "_"]
+}

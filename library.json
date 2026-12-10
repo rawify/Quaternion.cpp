@@ -1,0 +1,25 @@
+{
+  "name": "Quaternion",
+  "version": "1.1.0",
+  "description": "Fast quaternion arithmetic and 3D rotations for microcontrollers: Hamilton products, normalization, axis-angle, two-vector and Euler conversion, and vector rotation.",
+  "keywords": "quaternion, rotation, orientation, imu, euler, 3d, math",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rawify/Quaternion.cpp.git"
+  },
+  "authors": {
+    "name": "Robert Eisele",
+    "url": "https://raw.org/",
+    "maintainer": true
+  },
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "*",
+  "headers": "quaternion.h",
+  "export": {
+    "exclude": ["tests", "context7.json"]
+  },
+  "build": {
+    "srcFilter": ["+<quaternion.cpp>"]
+  }
+}
